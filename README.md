@@ -39,14 +39,6 @@
 
 ---
 
-## 📸 Screenshots
-
-*(Add your screenshots here! Example:)*
-- `Dashboard View`
-- `Task Management Board`
-- `Employee Leaderboard`
-
----
 
 ## 🚀 Getting Started
 
